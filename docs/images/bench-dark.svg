@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 374" width="880" height="374" role="img" aria-label="Decode speed in tokens per second on one RTX 4090, code and prose, for each model and preset">
+<rect width="880" height="374" rx="12" fill="#0d1117"/>
+<g font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<text x="24" y="38" font-size="20" font-weight="600" fill="#efefef">Decode speed, tokens per second</text>
+<text x="24" y="62" font-size="14" fill="#9c9c9c">One RTX 4090 that also drives the desktop · 512-token answers, thinking off</text>
+<rect x="674" y="28" width="12" height="12" rx="3" fill="#338ced"/><text x="692" y="39" font-size="14" fill="#efefef">Code</text>
+<rect x="754" y="28" width="12" height="12" rx="3" fill="#e76624"/><text x="772" y="39" font-size="14" fill="#efefef">Prose</text>
+<line x1="250.0" y1="86" x2="250.0" y2="324" stroke="#30363d" stroke-width="1"/><text x="250.0" y="344" font-size="12" text-anchor="middle" fill="#9c9c9c">0</text>
+<line x1="364.8" y1="86" x2="364.8" y2="324" stroke="#30363d" stroke-width="1"/><text x="364.8" y="344" font-size="12" text-anchor="middle" fill="#9c9c9c">50</text>
+<line x1="479.6" y1="86" x2="479.6" y2="324" stroke="#30363d" stroke-width="1"/><text x="479.6" y="344" font-size="12" text-anchor="middle" fill="#9c9c9c">100</text>
+<line x1="594.4" y1="86" x2="594.4" y2="324" stroke="#30363d" stroke-width="1"/><text x="594.4" y="344" font-size="12" text-anchor="middle" fill="#9c9c9c">150</text>
+<line x1="709.2" y1="86" x2="709.2" y2="324" stroke="#30363d" stroke-width="1"/><text x="709.2" y="344" font-size="12" text-anchor="middle" fill="#9c9c9c">200</text>
+<line x1="824.0" y1="86" x2="824.0" y2="324" stroke="#30363d" stroke-width="1"/><text x="824.0" y="344" font-size="12" text-anchor="middle" fill="#9c9c9c">250</text>
+<text x="236" y="106" font-size="15" font-weight="600" text-anchor="end" fill="#efefef">Qwen4-35B-A3B</text><text x="236" y="123" font-size="12.5" text-anchor="end" fill="#9c9c9c">fast · experts in RAM, MTP · 262K</text>
+<path d="M250.0 92H770.1768Q774.1768 92 774.1768 96V104Q774.1768 108 770.1768 108H250.0Z" fill="#338ced"/>
+<text x="780.1768" y="104.5" font-size="12.5" fill="#efefef">228</text>
+<path d="M250.0 110H741.7064Q745.7064 110 745.7064 114V122Q745.7064 126 741.7064 126H250.0Z" fill="#e76624"/>
+<text x="751.7064" y="122.5" font-size="12.5" fill="#efefef">216</text>
+<text x="236" y="170" font-size="15" font-weight="600" text-anchor="end" fill="#efefef">Qwen4-35B-A3B</text><text x="236" y="187" font-size="12.5" text-anchor="end" fill="#9c9c9c">gpu · all on the card · 262K</text>
+<path d="M250.0 156H702.2152Q706.2152 156 706.2152 160V168Q706.2152 172 702.2152 172H250.0Z" fill="#338ced"/>
+<text x="712.2152" y="168.5" font-size="12.5" fill="#efefef">199</text>
+<path d="M250.0 174H701.9856Q705.9856 174 705.9856 178V186Q705.9856 190 701.9856 190H250.0Z" fill="#e76624"/>
+<text x="711.9856" y="186.5" font-size="12.5" fill="#efefef">199</text>
+<text x="236" y="234" font-size="15" font-weight="600" text-anchor="end" fill="#efefef">Qwen3.8-27B</text><text x="236" y="251" font-size="12.5" text-anchor="end" fill="#9c9c9c">fast · DFlash2 · 131K</text>
+<path d="M250.0 220H778.2128Q782.2128 220 782.2128 224V232Q782.2128 236 778.2128 236H250.0Z" fill="#338ced"/>
+<text x="788.2128" y="232.5" font-size="12.5" fill="#efefef">232</text>
+<path d="M250.0 238H489.376Q493.376 238 493.376 242V250Q493.376 254 489.376 254H250.0Z" fill="#e76624"/>
+<text x="499.376" y="250.5" font-size="12.5" fill="#efefef">106</text>
+<text x="236" y="298" font-size="15" font-weight="600" text-anchor="end" fill="#efefef">Qwen3.8-27B</text><text x="236" y="315" font-size="12.5" text-anchor="end" fill="#9c9c9c">long · MTP · 262K</text>
+<path d="M250.0 284H606.0128Q610.0128 284 610.0128 288V296Q610.0128 300 606.0128 300H250.0Z" fill="#338ced"/>
+<text x="616.0128" y="296.5" font-size="12.5" fill="#efefef">157</text>
+<path d="M250.0 302H480.6512Q484.6512 302 484.6512 306V314Q484.6512 318 480.6512 318H250.0Z" fill="#e76624"/>
+<text x="490.6512" y="314.5" font-size="12.5" fill="#efefef">102</text>
+</g></svg>

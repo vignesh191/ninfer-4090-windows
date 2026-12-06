@@ -1,0 +1,17 @@
+NInfer 4090 for Windows
+Copyright 2026 the contributors. Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The release package bundles third-party components under their own licenses;
+their full texts are in the package's licenses\ folder:
+
+  FFmpeg libraries (avcodec, avformat, avutil, swscale, swresample)  LGPL 2.1 or later
+  Mbed TLS                                                           Apache 2.0 or GPL 2.0 or later
+  zlib                                                               zlib License
+  pkgconf                                                            ISC-style
+  vcpkg build helpers                                                MIT
+  NVIDIA CUDA runtime libraries (backends\cuda13)                    NVIDIA CUDA EULA
+
+Model weights are not part of this package. download.bat fetches them from
+Hugging Face, where each model carries its own license (Apache 2.0 for both).
+
+NVIDIA, CUDA, GeForce and RTX are trademarks of NVIDIA Corporation.

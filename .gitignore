@@ -1,0 +1,7 @@
+*.ninfer
+*.part
+*.exe
+*.dll
+*.zip
+models/
+release/
